@@ -1,0 +1,222 @@
+[
+  {
+    "quarter": "Q1 2026",
+    "title": "AI 에이전트 시대 본격 개막, 실무형 인재 중심 채용 전환",
+    "jobTrends": [
+      {
+        "job": "백엔드",
+        "direction": "up",
+        "change": "+12%",
+        "topSkills": ["Python/FastAPI", "LLM API 통합", "클라우드 네이티브(K8s)"]
+      },
+      {
+        "job": "앱개발",
+        "direction": "stable",
+        "change": "+3%",
+        "topSkills": ["Flutter/Dart", "Swift UI", "On-device AI"]
+      },
+      {
+        "job": "게임개발",
+        "direction": "down",
+        "change": "-5%",
+        "topSkills": ["Unreal Engine 5", "Unity DOTS", "프로시저럴 생성"]
+      },
+      {
+        "job": "데이터",
+        "direction": "up",
+        "change": "+22%",
+        "topSkills": ["LLM Fine-tuning", "RAG 파이프라인", "MLOps"]
+      },
+      {
+        "job": "디자인",
+        "direction": "stable",
+        "change": "+2%",
+        "topSkills": ["AI 프로토타이핑", "디자인 시스템", "Figma Dev Mode"]
+      },
+      {
+        "job": "PM",
+        "direction": "up",
+        "change": "+10%",
+        "topSkills": ["AI 프로덕트 기획", "데이터 기반 의사결정", "에이전트 워크플로우 설계"]
+      },
+      {
+        "job": "마케팅",
+        "direction": "stable",
+        "change": "보합",
+        "topSkills": ["AI 콘텐츠 자동화", "퍼포먼스 마케팅", "CRM 분석"]
+      },
+      {
+        "job": "QA",
+        "direction": "down",
+        "change": "-8%",
+        "topSkills": ["AI 기반 테스트 자동화", "CI/CD 파이프라인", "성능 테스트"]
+      }
+    ],
+    "keywords": ["에이전틱 AI", "LLM 엔지니어", "질적 채용 전환", "신입 공고 감소", "AI 역량 테스트 도입", "풀스택 개발자"]
+  },
+  {
+    "quarter": "Q2 2026",
+    "title": "상반기 공채 러시 마무리, AI·클라우드 직군 채용 비중 역대 최고",
+    "jobTrends": [
+      {
+        "job": "백엔드",
+        "direction": "up",
+        "change": "+15%",
+        "topSkills": ["Go/Rust", "마이크로서비스 아키텍처", "AI 인프라 구축"]
+      },
+      {
+        "job": "앱개발",
+        "direction": "up",
+        "change": "+7%",
+        "topSkills": ["Kotlin Multiplatform", "React Native", "AI 챗봇 UI 통합"]
+      },
+      {
+        "job": "게임개발",
+        "direction": "stable",
+        "change": "+1%",
+        "topSkills": ["AI NPC 시스템", "서버 메시 아키텍처", "크로스플랫폼"]
+      },
+      {
+        "job": "데이터",
+        "direction": "up",
+        "change": "+25%",
+        "topSkills": ["벡터 DB 운영", "AI 에이전트 평가", "실시간 데이터 파이프라인"]
+      },
+      {
+        "job": "디자인",
+        "direction": "up",
+        "change": "+5%",
+        "topSkills": ["AI UX 패턴 설계", "모션 디자인", "접근성 설계"]
+      },
+      {
+        "job": "PM",
+        "direction": "up",
+        "change": "+13%",
+        "topSkills": ["AI 제품 로드맵", "기술 스펙 작성", "A/B 테스트 설계"]
+      },
+      {
+        "job": "마케팅",
+        "direction": "up",
+        "change": "+4%",
+        "topSkills": ["생성형 AI 마케팅", "SEO with AI", "숏폼 콘텐츠 전략"]
+      },
+      {
+        "job": "QA",
+        "direction": "stable",
+        "change": "-2%",
+        "topSkills": ["AI 코드 리뷰 도구", "E2E 자동화(Playwright)", "보안 테스트"]
+      }
+    ],
+    "keywords": ["AI 네이티브 기업", "소프트웨어 정의 차량(SDV)", "클라우드 네이티브", "개발자 경험(DX)", "하이브리드 근무", "코딩테스트 고도화"]
+  },
+  {
+    "quarter": "Q3 2026",
+    "title": "하반기 채용 시즌 돌입, 멀티모달 AI·로보틱스 인재 수요 급증",
+    "jobTrends": [
+      {
+        "job": "백엔드",
+        "direction": "up",
+        "change": "+18%",
+        "topSkills": ["AI 에이전트 오케스트레이션", "gRPC/이벤트 드리븐", "Terraform/IaC"]
+      },
+      {
+        "job": "앱개발",
+        "direction": "up",
+        "change": "+8%",
+        "topSkills": ["Compose Multiplatform", "AR/XR 개발", "엣지 AI 통합"]
+      },
+      {
+        "job": "게임개발",
+        "direction": "up",
+        "change": "+6%",
+        "topSkills": ["AI 기반 게임 밸런싱", "라이브 서비스 운영", "메타버스 플랫폼"]
+      },
+      {
+        "job": "데이터",
+        "direction": "up",
+        "change": "+20%",
+        "topSkills": ["멀티모달 AI", "합성 데이터 생성", "데이터 거버넌스"]
+      },
+      {
+        "job": "디자인",
+        "direction": "stable",
+        "change": "+3%",
+        "topSkills": ["공간 컴퓨팅 UI", "AI 기반 디자인 QA", "브랜드 시스템 확장"]
+      },
+      {
+        "job": "PM",
+        "direction": "up",
+        "change": "+15%",
+        "topSkills": ["AI 거버넌스 정책", "PLG(Product-Led Growth)", "글로벌 런칭 전략"]
+      },
+      {
+        "job": "마케팅",
+        "direction": "up",
+        "change": "+6%",
+        "topSkills": ["AI 개인화 마케팅", "데이터 드리븐 캠페인", "옴니채널 전략"]
+      },
+      {
+        "job": "QA",
+        "direction": "stable",
+        "change": "보합",
+        "topSkills": ["AI 테스트 케이스 생성", "카오스 엔지니어링", "모바일 디바이스팜"]
+      }
+    ],
+    "keywords": ["멀티모달 AI", "로보틱스 SW", "AI 거버넌스", "반도체 SW 인력", "리스킬링", "즉시 전력감 채용"]
+  },
+  {
+    "quarter": "Q4 2026",
+    "title": "2026 결산: AI가 채용의 기준을 바꾼 해, 2027 시장 재편 예고",
+    "jobTrends": [
+      {
+        "job": "백엔드",
+        "direction": "up",
+        "change": "+14%",
+        "topSkills": ["AI 인프라 최적화", "서버리스 아키텍처", "분산 시스템 설계"]
+      },
+      {
+        "job": "앱개발",
+        "direction": "up",
+        "change": "+6%",
+        "topSkills": ["AI 어시스턴트 앱", "Super App 개발", "성능 최적화"]
+      },
+      {
+        "job": "게임개발",
+        "direction": "stable",
+        "change": "+2%",
+        "topSkills": ["UGC 플랫폼 개발", "AI 콘텐츠 파이프라인", "클라우드 게이밍"]
+      },
+      {
+        "job": "데이터",
+        "direction": "up",
+        "change": "+18%",
+        "topSkills": ["AI 모델 경량화", "프롬프트 엔지니어링", "데이터 프라이버시"]
+      },
+      {
+        "job": "디자인",
+        "direction": "up",
+        "change": "+4%",
+        "topSkills": ["AI 협업 디자인 툴", "서비스 디자인", "데이터 시각화"]
+      },
+      {
+        "job": "PM",
+        "direction": "up",
+        "change": "+12%",
+        "topSkills": ["AI ROI 분석", "프로덕트 애널리틱스", "스테이크홀더 매니지먼트"]
+      },
+      {
+        "job": "마케팅",
+        "direction": "up",
+        "change": "+5%",
+        "topSkills": ["AI 광고 최적화", "커뮤니티 빌딩", "리텐션 마케팅"]
+      },
+      {
+        "job": "QA",
+        "direction": "up",
+        "change": "+3%",
+        "topSkills": ["AI 품질 모니터링", "SRE(사이트 신뢰성)", "컴플라이언스 테스트"]
+      }
+    ],
+    "keywords": ["AI 채용 표준화", "사이드 프로젝트 포트폴리오", "경력직 슈퍼개발자", "글로벌 리모트 채용", "AI 윤리", "2027 채용시장 전망"]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "원티드",
+    "url": "https://www.wanted.co.kr",
+    "category": "종합 채용",
+    "desc": "IT/스타트업 중심 채용 플랫폼. 직무별 공고 수 추이 확인에 유용."
+  },
+  {
+    "name": "사람인",
+    "url": "https://www.saramin.co.kr",
+    "category": "종합 채용",
+    "desc": "국내 최대 채용 사이트. 대기업/중견기업 공채 일정, 채용 트렌드 리포트 제공."
+  },
+  {
+    "name": "잡코리아",
+    "url": "https://www.jobkorea.co.kr",
+    "category": "종합 채용",
+    "desc": "공채 달력, 기업 리뷰, 연봉 정보. 대기업/공기업 일정 추적에 유용."
+  },
+  {
+    "name": "점핏",
+    "url": "https://www.jumpit.co.kr",
+    "category": "IT 특화",
+    "desc": "개발자 특화 채용 플랫폼. 기술 스택별 공고 필터링, 연봉 정보."
+  },
+  {
+    "name": "프로그래머스",
+    "url": "https://programmers.co.kr",
+    "category": "IT 특화",
+    "desc": "코딩테스트 + 채용 연계. 기업별 코딩테스트 일정, 개발자 채용 행사."
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com",
+    "category": "글로벌",
+    "desc": "글로벌 네트워킹 + 채용. 외국계 기업, 해외 취업 트렌드 파악."
+  },
+  {
+    "name": "로켓펀치",
+    "url": "https://www.rocketpunch.com",
+    "category": "스타트업",
+    "desc": "스타트업 전문 채용 플랫폼. 초기 스타트업 채용 동향 파악."
+  },
+  {
+    "name": "블라인드",
+    "url": "https://www.teamblind.com",
+    "category": "커뮤니티",
+    "desc": "직장인 커뮤니티. 채용 후기, 기업 내부 분위기, 연봉 정보 등 현장감 있는 정보."
+  },
+  {
+    "name": "Dev-Event",
+    "url": "https://github.com/brave-people/Dev-Event",
+    "category": "개발자 행사",
+    "desc": "개발자 컨퍼런스, 해커톤, 세미나 등 개발자 행사 총정리."
+  },
+  {
+    "name": "이벤터스",
+    "url": "https://event-us.kr",
+    "category": "행사/컨퍼런스",
+    "desc": "테크 컨퍼런스, 네트워킹, 채용 행사 등 이벤트 통합 플랫폼."
+  }
+]
